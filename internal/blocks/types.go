@@ -40,7 +40,7 @@ type Image struct {
 
 // PlainText is a text object with type "plain_text".
 type PlainText struct {
-	Type  string `json:"type"`  // always "plain_text"
+	Type  string `json:"type"` // always "plain_text"
 	Text  string `json:"text"`
 	Emoji bool   `json:"emoji"` // true enables emoji shortcodes in Slack
 }
