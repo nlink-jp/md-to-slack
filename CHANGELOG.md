@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-31
+
 ### Changed
 
 - `make vuln` — and so `make package` — scans every platform in `PLATFORMS`,
